@@ -1,0 +1,83 @@
+body {
+  background-color: whitesmoke;
+}
+svg {
+  width: 20px;
+}
+.product {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-direction: row-reverse;
+}
+.content {
+  display: flex;
+  gap: 2rem;
+  margin-left: 10rem;
+  align-items: center;
+  justify-content: space-around;
+}
+.content a {
+  text-transform: capitalize;
+  text-decoration: none;
+  font-weight: bold;
+  color: #0a0909;
+  padding: 10px;
+}
+.logo img {
+  width: 69%;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.header {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 100px;
+  position: sticky !important;
+  top: 0 !important;
+  bottom: 0;
+  left: 0;
+  justify-content: space-around;
+}
+.admin {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.admin img {
+  width: 20%;
+  border-radius: 100%;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+  margin-left: 5rem;
+}
+.togglebtn {
+  background-color: #eee;
+  width: 12vw;
+  border-radius: 20px;
+  height: 3vh;
+  position: relative;  
+}
+span {
+  background-color: #0a0909;
+  position: absolute;
+  z-index: 1000;
+  height: 3vh;
+  border-radius: 100%;
+  width: 1.5vw;
+}
+.admin p{
+      font-weight: bold;
+}
+.content a:focus{
+      background-color: #eee;
+      border-radius: 20px;
+      transition: 400ms ease-in-out;
+}

@@ -1,0 +1,10 @@
+h1{
+  text-align: center;
+  text-transform: capitalize;
+  color: #e81b1b;
+  text-decoration: underline;
+  font-size: 3rem;
+}
+.CardItems{
+  font-size: 60px;
+}
